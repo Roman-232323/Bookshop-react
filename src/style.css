@@ -286,9 +286,7 @@ button:disabled {
   position: relative;
   overflow: hidden;
   padding: 15px 9px 9px 13px;
-  background:
-    linear-gradient(90deg, #0003, transparent 3%, #0002 5%, transparent 7%),
-    var(--cover);
+  background: var(--cover);
   color: var(--ink, #fff7df);
   border-radius: 3px 5px 5px 3px;
   text-align: center;
@@ -306,94 +304,33 @@ button:disabled {
 .binding strong {
   font-size: 16px;
   line-height: 1.03;
-  margin-top: 8px;
-  z-index: 1;
+  margin: auto 0;
   hyphens: auto;
-}
-.binding i {
-  margin: auto;
-  display: block;
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  background: repeating-radial-gradient(
-    circle at 50% 70%,
-    transparent 0 4px,
-    var(--gold) 5px 6px
-  );
 }
 .design1 {
   --paper: #f0e2d8;
   --cover: #82342b;
-  --gold: #ffbf76;
-}
-.design1 i {
-  background: radial-gradient(
-    circle at 69% 29%,
-    var(--cover) 37%,
-    #ffd486 38% 60%,
-    transparent 61%
-  );
-  transform: rotate(-18deg);
 }
 .design2 {
   --paper: #dce8e7;
   --cover: #1e4954;
-  --gold: #9ad5cf;
-}
-.design2 i {
-  border-radius: 0;
-  transform: rotate(45deg) scale(0.8);
-  background: repeating-linear-gradient(
-    45deg,
-    #90c4b8 0 1px,
-    transparent 2px 5px
-  );
-  border: 2px solid #e8c689;
 }
 .design3 {
   --paper: #eee5cc;
   --cover: #eabb65;
   --ink: #44221d;
-  --gold: #873928;
-}
-.design3 i {
-  background: repeating-radial-gradient(
-    ellipse at bottom,
-    #853e31 0 2px,
-    transparent 3px 6px
-  );
-  border-radius: 60% 0;
 }
 .design4 {
   --paper: #e4e3ee;
   --cover: #46446c;
-  --gold: #fec7ab;
-}
-.design4 i {
-  background: repeating-conic-gradient(
-    #fec7ab 0deg 5deg,
-    transparent 6deg 15deg
-  );
 }
 .design5 {
   --paper: #dfe9da;
   --cover: #295b48;
-  --gold: #ffda8b;
 }
 .design0 {
   --paper: #f1ddda;
   --cover: #aa4435;
-  --gold: #ffdbbb;
-}
-.design0 i {
-  border: 3px solid #ffe6bc;
-  background: linear-gradient(
-    140deg,
-    transparent 48%,
-    #ffe6bc 49% 53%,
-    transparent 54%
-  );
 }
 .pages {
   margin-top: 30px;

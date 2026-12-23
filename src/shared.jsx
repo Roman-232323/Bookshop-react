@@ -120,7 +120,6 @@ export function Cover({ book }) {
           {book.author_names.map((a) => a.split(" ").at(-1)).join(" · ")}
         </span>
         <strong>{book.name}</strong>
-        <i />
         <small>{book.publisher_name}</small>
       </div>
     </div>
